@@ -64,7 +64,6 @@ class NotificationScreen extends Component {
     }).catch((error) => {
       console.error(error);
     });
-    // const shopDomain = "35edcf-2.myshopify.com"; // Replace with your shop's domain
     // const apiUrl = `https://${shopDomain}/admin/api/2021-10/products.json`; // You may need to adjust the API version (e.g., 2021-10)
     // // Make a GET request to fetch the product list
     // fetch(apiUrl, {
