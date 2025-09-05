@@ -1,7 +1,9 @@
 apply plugin: "com.android.application"
 apply plugin: "org.jetbrains.kotlin.android"
 apply plugin: "com.facebook.react"
-
+project.ext.react = [
+    enableHermes: true,  // <--- enable Hermes
+]
 /**
  * This is the configuration block to customize your React Native Android app.
  * By default you don't need to apply any configuration, just uncomment the lines you need.
@@ -52,6 +54,9 @@ react {
 
     /* Autolinking */
     autolinkLibrariesWithApp()
+      // Disable codegen for JS-only libraries (they don’t have JNI)
+     jsRootDir = file("../../")  // keep JS bundling happy
+    // disableCodegen true
 }
 
 /**
